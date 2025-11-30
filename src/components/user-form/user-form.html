@@ -1,0 +1,23 @@
+<div class="form-container">
+  <h2>{{ id ? 'Edit User' : 'Register User' }}</h2>
+
+  <div *ngIf="error" class="error-box" style="color: red;">{{ error }}</div>
+
+  <label>Username:</label>
+  <input type="text" [(ngModel)]="name" />
+
+  <label>Email:</label>
+  <input type="email" [(ngModel)]="email" />
+
+  <label>Password:</label>
+  <input type="password" [(ngModel)]="password" />
+
+  <label>Favorite Team:</label>
+  <input type="text" [(ngModel)]="favoriteTeam" />
+
+  <button (click)="save()">
+    {{ id ? 'Save Changes' : 'Register' }}
+  </button>
+
+  <button class="back" (click)="goBack()">Back</button>
+</div>

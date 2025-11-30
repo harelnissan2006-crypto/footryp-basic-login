@@ -1,0 +1,21 @@
+<div class="users-container">
+  <h2>Users List</h2>
+
+  <button class="add-btn" (click)="goToAddUser()">Add User</button>
+
+  <ul class="users-list">
+    <li *ngFor="let user of users" class="user-item">
+      <div class="info">
+        <strong>{{ user.name }}</strong>
+        <span>{{ user.email }}</span>
+      </div>
+
+      <div class="actions">
+        <button class="edit-btn" (click)="editUser(user.id)">Edit</button>
+        <button class="delete-btn" (click)="deleteUser(user.id)">Delete</button>
+      </div>
+    </li>
+  </ul>
+
+  <button class="back-btn" (click)="goBack()">Back</button>
+</div>
